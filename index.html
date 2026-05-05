@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishwatech Electrical & Supply</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logoee.png">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <span class="brand"> Vishwatech⚡</span>
+    <span class="tagline">Get Your Electrician</span>
+    
+</div>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle">☰</div>
+
+    <!-- MENU -->
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <span class="hero-badge">⚡ Trusted Electrical Service</span>
+
+        <h1>Safe Electrical Work with Quality Material</h1>
+
+        <p>
+            New House Wiring, Repair, Switchboard Fitting aur Material Supply —
+            sab kuch ek hi jagah, professional finishing ke saath.
+        </p>
+
+        <p>25+ Years Expirience </p>
+
+        <div class="hero-buttons">
+            <a class="btn" href="https://wa.me/917393816940" target="_blank">💬 WhatsApp Now</a>
+            
+        </div>
+    </div>
+</section>
+
+
+<!-- SERVICES -->
+<section id="services">
+    <h2 class="section-title">Our Services ⚡</h2>
+
+    <div class="service-container">
+
+        <a href="services/wiring.html" class="service-box">
+            <span class="service-icon">🏠</span>
+            <div>
+                <h3>New House Complete Wiring</h3>
+                <p>Complete safe wiring for new homes.</p>
+            </div>
+            <span class="service-arrow">→</span>
+        </a>
+
+        <a href="services/underground.html" class="service-box">
+            <span class="service-icon">🔌</span>
+            <div>
+                <h3>Underground Wiring</h3>
+                <p>Durable underground cable setup.</p>
+            </div>
+            <span class="service-arrow">→</span>
+        </a>
+
+        <a href="services/repair.html" class="service-box">
+            <span class="service-icon">🛠</span>
+            <div>
+                <h3>Electrical Fault Repair</h3>
+                <p>Fast repair for faults and power issues.</p>
+            </div>
+            <span class="service-arrow">→</span>
+        </a>
+
+        <a href="services/switchB.html" class="service-box">
+            <span class="service-icon">🔲</span>
+            <div>
+                <h3>Switchboard & Fitting</h3>
+                <p>Clean fitting with safe connection.</p>
+            </div>
+            <span class="service-arrow">→</span>
+        </a>
+
+        <a href="services/material.html" class="service-box">
+            <span class="service-icon">📦</span>
+            <div>
+                <h3>Material Supply</h3>
+                <p>Quality electrical materials available.</p>
+            </div>
+            <span class="service-arrow">→</span>
+        </a>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+
+    <div class="about-box">
+
+        <h2 class="section-title">About Us ⚡</h2>
+
+        <p>
+            Hum Vishwatech Electrical team hain jo ghar ki wiring se lekar
+            electrical repair tak complete solution provide karte hain.
+        </p>
+
+        <p>
+            Hamara focus hai safe installation, long-lasting material aur
+            professional finishing. Hum har kaam me quality aur trust maintain karte hain.
+        </p>
+
+        <div class="about-highlights">
+            <span>✔ Safe Work</span>
+            <span>✔ Quality Material</span>
+            <span>✔ Fast Service</span>
+            <span>✔ Trusted Team</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!--why us-->
+<section id="why-us">
+    <h2 class="section-title">Why Choose Us ⚡</h2>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <h3>⚡ Safe & Reliable</h3>
+            <p>Hum har wiring kaam safety standards ke saath karte hain, taaki aapka ghar hamesha secure rahe.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>⏱ On-Time Service</h3>
+            <p>Time ki value samajhte hain — har project commitment ke saath time pe complete hota hai.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>💰 Affordable Pricing</h3>
+            <p>No hidden charges — clear aur budget-friendly pricing.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🏠 Home Service</h3>
+            <p>Doorstep service available — aapko kahin jane ki zarurat nahi.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🛠 Expert Team</h3>
+            <p>Experienced electricians jo har problem ka perfect solution dete hain.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>📞 Quick Support</h3>
+            <p>Emergency ho ya normal kaam — hum jaldi respond karte hain.</p>
+        </div>
+
+    </div>
+</section>
+
+<!--review-->
+<section id="reviews">
+    <h2 class="section-title">Customer Reviews ⭐</h2>
+
+    <div class="review-form">
+        <input type="text" id="name" placeholder="Your Name">
+
+        <label class="photo-upload">
+            📸 Upload Photo Optional
+            <input type="file" id="photo" accept="image/*">
+        </label>
+
+        <textarea id="message" placeholder="Write your review..."></textarea>
+
+        <button onclick="addReview()">Submit Review</button>
+    </div>
+
+    <div class="review-container" id="reviewContainer"></div>
+
+    <h2 class="section-title gallery-title">Customer Photo Gallery 📸</h2>
+  <div class="customer-gallery-wrapper">
+    <button class="gallery-arrow left" onclick="scrollCustomerGallery(-1)">‹</button>
+
+    <div class="customer-gallery" id="customerGallery"></div>
+
+    <button class="gallery-arrow right" onclick="scrollCustomerGallery(1)">›</button>
+</div>
+</section>
+
+<!--gallery-->
+<section id="gallery">
+    <h2 class="section-title">Our Work Gallery ⚡</h2>
+
+    <div class="gallery-container">
+
+        <img src="images/work1.jpg" alt="work">
+        <img src="images/work2.jpg" alt="work">
+        <img src="images/work3.jpg" alt="work">
+        <img src="images/work4.jpg" alt="work">
+        <img src="images/work5.jpg" alt="work">
+        <img src="images/work6.jpg" alt="work">
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Us ⚡</h2>
+
+    <div class="contact-box">
+
+        <p>📞 Call Now: <strong>7393816940</strong></p>
+        <p>💬 WhatsApp: Available 24/7</p>
+        <p>📍 Location: Your Shop Address</p>
+
+        <div class="contact-buttons">
+            <a href="tel:7393816940" class="call-btn">📞 Call Now</a>
+            <a href="https://wa.me/917393816940" class="whatsapp-btn">💬 WhatsApp</a>
+        </div>
+
+    </div>
+    <div class="social-links">
+    <a href="https://www.instagram.com/arey_raunakkk?igsh=cjJnaDNxaDYzbHV5" target="_blank" class="insta">
+        📸 Instagram
+    </a>
+
+    <a href="https://www.facebook.com/share/1FoM4cGAkz/" target="_blank" class="facebook">
+        👍 Facebook
+    </a>
+</div>
+</section>
+<!-- JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
